@@ -12,7 +12,7 @@ One image summing up the world's news of Saturday 5 December 2026: the Fujian tu
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-The program (Node 22, standard library only) decodes the embedded 1024x1024 PNG and writes it to `entry.png` in the output directory. It runs with no network.
+The program (Node 22, standard library only) copies the bundled 1024x1024 PNG (image.png) and writes it to `entry.png` in the output directory. It runs with no network.
 
 ---
 
